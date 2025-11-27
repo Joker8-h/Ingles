@@ -1,0 +1,112 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Título -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="English Animal Quiz"
+            android:textSize="26sp"
+            android:padding="10dp"/>
+
+        <!-- Pregunta 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. Which animal is the fastest?"
+            android:textSize="18sp"
+            android:paddingTop="10dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgFastestAnimal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rbDog"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dog" />
+
+            <RadioButton
+                android:id="@+id/rbCheetah"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cheetah" />
+
+            <RadioButton
+                android:id="@+id/rbElephant"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Elephant" />
+        </RadioGroup>
+
+        <!-- Pregunta 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. Select the animals that can fly:"
+            android:textSize="18sp"
+            android:paddingTop="10dp"/>
+
+        <CheckBox
+            android:id="@+id/cbEagle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Eagle" />
+
+        <CheckBox
+            android:id="@+id/cbPenguin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Penguin" />
+
+        <CheckBox
+            android:id="@+id/cbBat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bat" />
+
+        <!-- Pregunta 3 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. Which animal says 'Moo'?"
+            android:textSize="18sp"
+            android:paddingTop="10dp"/>
+
+        <Spinner
+            android:id="@+id/spnMoo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:spinnerMode="dropdown"/>
+
+        <Button
+            android:id="@+id/btnCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="verificar respuesta"
+            android:padding="10dp"
+            android:layout_marginTop="20dp"/>
+
+
+        <TextView
+            android:id="@+id/txtResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="tu puntaje es:"
+            android:textSize="20sp"
+            android:padding="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

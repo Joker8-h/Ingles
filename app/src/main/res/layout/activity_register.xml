@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+
+    tools:context=".Controller.Register">
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/REGISTRO"
+    android:layout_gravity="center"
+    android:layout_margin="20dp"
+
+/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NOMBRE Y APELLIDO COMPLETO:"
+        android:layout_gravity="center"
+        android:layout_margin="0dp"/>
+
+    <EditText
+
+        android:id="@+id/etNombre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/nombre"
+        android:layout_gravity="center"/>
+    <TextView
+        android:layout_marginTop="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="APELLIDO:"
+        android:layout_gravity="center"
+        />
+
+    <EditText
+
+        android:id="@+id/etApellido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Apellido"
+        android:layout_gravity="center"/>
+
+
+    <TextView
+        android:layout_marginTop="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NOMBRE DE USUARIO:"
+        android:layout_gravity="center"
+        />
+    <EditText
+        android:id="@+id/etnickname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="USUARIO"
+        />
+    <TextView
+        android:layout_marginTop="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EDAD:"
+        android:layout_gravity="center"
+        />
+    <EditText
+        android:id="@+id/etedad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="EDAD"
+        />
+<TextView
+    android:layout_marginTop="40dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="COLEGIOS:"
+    android:layout_gravity="center"
+    />
+
+    <Spinner
+        android:id="@+id/spcolegio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:entries="@array/colegios"
+        />
+
+    <RadioGroup
+
+        android:layout_marginTop="10dp"
+        android:id="@+id/rgSexo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_gravity="center">
+
+        <RadioButton
+            android:id="@+id/rbtelevisor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FEMENINO" />
+
+        <RadioButton
+
+            android:id="@+id/rbradio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MASCULINO" />
+    </RadioGroup>
+     <Button
+
+         android:id="@+id/btnRegistrar"
+         android:layout_width="wrap_content"
+         android:layout_height="50dp"
+         android:layout_gravity="center"
+         android:text="INGRESAR"
+
+         />
+
+
+
+
+
+</LinearLayout>

@@ -1,0 +1,49 @@
+<resources>
+    <string name="play">PREGUNTAS</string>
+    <string name="aprender">APRENDER</string>
+    <string name="titulo1">Bienvenido A EnglishLab</string>
+    <string name="app_name">Englishlab</string>
+    <string name="tituloboton">INICIA CON TU APRENDIZAJE</string>
+    <string name="boton_animal">ANIMALES</string>
+    <string name="boton_numeros">NUMEROS</string>
+    <string name="boton_colores">COLORES</string>
+    <string name="boton_figuras">FIGURAS</string>
+    <string name="mono">MONKEY</string>
+    <string name="castor">BEAVER</string>
+    <string name="elefante">ELEPHANT</string>
+    <string name="titulo_animales">bienvenido al mundo de los animales</string>
+    <string name="boton_traducir">PRONUNCIACION</string>
+    <string name="color_azul">BLUE</string>
+    <string name="color_amarillo">YELLOW</string>
+    <string name="color_rojo">RED</string>
+    <string name="color_verde">GREEN</string>
+    <string name="cuadrado">SQUARE</string>
+    <string name="triangulo">TRIANGLE</string>
+    <string name="rectangulo">RECTANGLE</string>
+    <string name="circulo">CIRCLE</string>
+    <string name="cero">ZERO</string>
+    <string name="uno">ONE</string>
+    <string name="dos">TWO</string>
+    <string name="tres">THREE</string>
+    <string name="cuatro">FOUR</string>
+    <string name="cinco">FIVE</string>
+    <string name="seis">SIX</string>
+    <string name="siete">SEVEN</string>
+    <string name="ocho">EIGHT</string>
+    <string name="nueve">NINE</string>
+    <string name="titulo_colores">bienvenido al mundo de los colores</string>
+    <string name="titulo_figuras">bienvenido al mundo de las figuras</string>
+    <string name="titulo_numeros">bienvenido al mundo de los numeros</string>
+    <string name="REGISTRO">REGISTRO</string>
+    <string name="nombre">NOMBRE Y APELLIDO</string>
+    <string-array name="colegios">
+        <item>seleccione su colegio</item>
+        <item>san agustin</item>
+        <item> Colegio Básico Real Popayán</item>
+        <item>Colegio Campestre Americano</item>
+        <item>Colegio Campestre Creando Sueños Popayán</item>
+        <item>Colegio Champagnat - Comunidad Hermanos Maristas de la Enseñanza</item>
+        <item>Colegio Hogar Madre de Dios</item>
+    </string-array>
+
+</resources>
